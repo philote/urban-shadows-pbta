@@ -122,18 +122,18 @@
   "media": [
     {
       "type": "screenshot",
-      "url": "modules/urban-shadows-pbta/main/assets/original/screenshot.webp",
+      "url": "modules/urban-shadows-pbta/assets/original/screenshot.webp",
       "caption": "Character Sheet"
     },
     {
       "type": "cover",
-      "url": "modules/urban-shadows-pbta/main/assets/magpie/cover.webp",
+      "url": "modules/urban-shadows-pbta/assets/magpie/cover.webp",
       "caption": "Cover Image"
     },
     {
       "type": "setup",
-      "url": "modules/urban-shadows-pbta/main/assets/magpie/package_image.webp",
-      "thumbnail": "modules/urban-shadows-pbta/main/assets/magpie/package_image_thumb.webp"
+      "url": "modules/urban-shadows-pbta/assets/magpie/package_image.webp",
+      "thumbnail": "modules/urban-shadows-pbta/assets/magpie/package_image_thumb.webp"
     }
   ]
 }
