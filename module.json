@@ -4,9 +4,9 @@
   "description": "Unofficial Urban Shadows 2E RPG custom sheet module, to be used with the Powered by the Apocalypse (PbtA) system.",
   "version": "#{VERSION}#",
   "compatibility": {
-    "minimum": 13,
-    "verified": 13.351,
-    "maximum": 13
+    "minimum": 14,
+    "verified": 14.371,
+    "maximum": 14
   },
   "authors": [
     {
@@ -33,7 +33,8 @@
         "id": "pbta",
         "type": "system",
         "compatibility": {
-          "minimum": "1.1.16"
+          "minimum": "1.2.2",
+          "verified": "1.2.2"
         }
       }
     ]
